@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmv1e7y2brkwk"
-path="res://.godot/imported/gui.png-82006fe6dc071acbd04166152085d1d9.ctex"
+uid="uid://8dt0uv164bl7"
+path="res://.godot/imported/enrty2.png-86d9b302c32a52870fcfaa7b82dceb9b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://gui.png"
-dest_files=["res://.godot/imported/gui.png-82006fe6dc071acbd04166152085d1d9.ctex"]
+source_file="res://assets/backgrounds/enrty2.png"
+dest_files=["res://.godot/imported/enrty2.png-86d9b302c32a52870fcfaa7b82dceb9b.ctex"]
 
 [params]
 

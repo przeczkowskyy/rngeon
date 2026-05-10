@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hi1cgnnyg43o"
-path="res://.godot/imported/warrior.png-6b6d9c95926c3fca1494c7e6c8410520.ctex"
+uid="uid://lak8ejhfjnj7"
+path="res://.godot/imported/mag_miniaturka.png-bb064d78dab01168cb49b5a891eb670a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://warrior.png"
-dest_files=["res://.godot/imported/warrior.png-6b6d9c95926c3fca1494c7e6c8410520.ctex"]
+source_file="res://assets/characters/mag_miniaturka.png"
+dest_files=["res://.godot/imported/mag_miniaturka.png-bb064d78dab01168cb49b5a891eb670a.ctex"]
 
 [params]
 

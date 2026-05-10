@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b8n1l8mj3prdy"
-path="res://.godot/imported/mage.png-f40047069d81f055fa40a2a36e7cc3d9.ctex"
+uid="uid://bgkwusdbf7j1i"
+path="res://.godot/imported/rat.png-b5409c26efb8da1cdf3c9e0dbf6fcf1d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://mage.png"
-dest_files=["res://.godot/imported/mage.png-f40047069d81f055fa40a2a36e7cc3d9.ctex"]
+source_file="res://assets/characters/rat.png"
+dest_files=["res://.godot/imported/rat.png-b5409c26efb8da1cdf3c9e0dbf6fcf1d.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsbqfl6p5h4o5"
-path="res://.godot/imported/rogue_miniaturka.png-992ceddfa8811a5b0cc86eed1d297228.ctex"
+uid="uid://b8n1l8mj3prdy"
+path="res://.godot/imported/mage.png-f40047069d81f055fa40a2a36e7cc3d9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://rogue_miniaturka.png"
-dest_files=["res://.godot/imported/rogue_miniaturka.png-992ceddfa8811a5b0cc86eed1d297228.ctex"]
+source_file="res://assets/characters/mage.png"
+dest_files=["res://.godot/imported/mage.png-f40047069d81f055fa40a2a36e7cc3d9.ctex"]
 
 [params]
 

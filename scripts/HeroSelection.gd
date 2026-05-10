@@ -148,7 +148,7 @@ func _build_ui() -> void:
 func _add_background() -> void:
 	var bg := TextureRect.new()
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
-	bg.texture      = load("res://hero_bg.png")
+	bg.texture      = load("res://assets/backgrounds/hero_bg.png")
 	bg.expand_mode  = TextureRect.EXPAND_IGNORE_SIZE
 	bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	add_child(bg)
@@ -194,7 +194,7 @@ func _add_heroes() -> void:
 	hbox.add_theme_constant_override("separation", 16)
 	add_child(hbox)
 
-	var hero_paths := ["res://warrior.png", "res://mage.png", "res://rogue.png"]
+	var hero_paths := ["res://assets/characters/warrior.png", "res://assets/characters/mage.png", "res://assets/characters/rogue.png"]
 
 	for i in range(HEROES.size()):
 		var col := VBoxContainer.new()
@@ -270,7 +270,7 @@ func _create_stat_popup() -> void:
 	# Tło: popup_stats.png lekko przezroczysty
 	var bg := TextureRect.new()
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
-	bg.texture      = load("res://popup_stats.png")
+	bg.texture      = load("res://assets/ui/popup_stats.png")
 	bg.expand_mode  = TextureRect.EXPAND_IGNORE_SIZE
 	bg.stretch_mode = TextureRect.STRETCH_SCALE
 	bg.modulate.a   = 0.92

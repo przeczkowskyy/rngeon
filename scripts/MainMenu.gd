@@ -70,7 +70,7 @@ func _build_ui() -> void:
 func _add_background() -> void:
 	var bg := TextureRect.new()
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
-	bg.texture      = load("res://bg_menu2.jpg")
+	bg.texture      = load("res://assets/backgrounds/bg_menu2.jpg")
 	bg.expand_mode  = TextureRect.EXPAND_IGNORE_SIZE
 	bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	add_child(bg)

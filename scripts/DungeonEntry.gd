@@ -73,14 +73,14 @@ func _build_ui() -> void:
 func _add_background() -> void:
 	_bg1 = TextureRect.new()
 	_bg1.set_anchors_preset(Control.PRESET_FULL_RECT)
-	_bg1.texture      = load("res://entry1.png")
+	_bg1.texture      = load("res://assets/backgrounds/entry1.png")
 	_bg1.expand_mode  = TextureRect.EXPAND_IGNORE_SIZE
 	_bg1.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	add_child(_bg1)
 
 	_bg2 = TextureRect.new()
 	_bg2.set_anchors_preset(Control.PRESET_FULL_RECT)
-	_bg2.texture      = load("res://enrty2.png")
+	_bg2.texture      = load("res://assets/backgrounds/enrty2.png")
 	_bg2.expand_mode  = TextureRect.EXPAND_IGNORE_SIZE
 	_bg2.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	_bg2.modulate.a   = 0.0

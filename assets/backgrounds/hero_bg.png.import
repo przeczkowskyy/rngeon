@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://lak8ejhfjnj7"
-path="res://.godot/imported/mag_miniaturka.png-bb064d78dab01168cb49b5a891eb670a.ctex"
+uid="uid://djgekel4doxfe"
+path="res://.godot/imported/hero_bg.png-7e37ff3c60bd41249b6fa5a7a7c38cf4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://mag_miniaturka.png"
-dest_files=["res://.godot/imported/mag_miniaturka.png-bb064d78dab01168cb49b5a891eb670a.ctex"]
+source_file="res://assets/backgrounds/hero_bg.png"
+dest_files=["res://.godot/imported/hero_bg.png-7e37ff3c60bd41249b6fa5a7a7c38cf4.ctex"]
 
 [params]
 

@@ -154,7 +154,7 @@ func _build_hud() -> void:
 
 	var bg := TextureRect.new()
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
-	bg.texture      = load("res://gui.png")
+	bg.texture      = load("res://assets/ui/gui.png")
 	bg.expand_mode  = TextureRect.EXPAND_IGNORE_SIZE
 	bg.stretch_mode = TextureRect.STRETCH_SCALE
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -286,7 +286,7 @@ func _build_popup() -> void:
 
 	var bg := TextureRect.new()
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
-	bg.texture      = load("res://popup_stats.png")
+	bg.texture      = load("res://assets/ui/popup_stats.png")
 	bg.expand_mode  = TextureRect.EXPAND_IGNORE_SIZE
 	bg.stretch_mode = TextureRect.STRETCH_SCALE
 	bg.modulate.a   = 0.92
@@ -328,13 +328,13 @@ func _refresh_hero_data() -> void:
 		_popup_val_labels[i].text = _format_stat_value(str(stats[STAT_KEYS[i]]))
 	match gs.selected_hero_index:
 		0:
-			_thumb_tex.texture = load("res://warrior_miniaturka.png")
+			_thumb_tex.texture = load("res://assets/characters/warrior_miniaturka.png")
 			_thumb_tex.visible = true
 		1:
-			_thumb_tex.texture = load("res://mag_miniaturka.png")
+			_thumb_tex.texture = load("res://assets/characters/mag_miniaturka.png")
 			_thumb_tex.visible = true
 		2:
-			_thumb_tex.texture = load("res://rogue_miniaturka.png")
+			_thumb_tex.texture = load("res://assets/characters/rogue_miniaturka.png")
 			_thumb_tex.visible = true
 		_:
 			_thumb_tex.visible = false
