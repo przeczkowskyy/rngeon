@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#0C0C11"/>
+  <rect x="10" y="10" width="108" height="108" fill="none" stroke="#444" stroke-width="4"/>
+  <text x="64" y="75" font-family="monospace" font-size="60" font-weight="bold"
+        text-anchor="middle" fill="#FFD700">D</text>
+  <text x="64" y="105" font-family="monospace" font-size="14"
+        text-anchor="middle" fill="#888">RNG</text>
+</svg>

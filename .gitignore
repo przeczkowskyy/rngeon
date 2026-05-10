@@ -1,0 +1,8 @@
+# Godot 4 - ignoruj folder generowany automatycznie
+.godot/
+
+# Eksporty
+*.pck
+*.exe
+*.apk
+*.aab
